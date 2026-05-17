@@ -60,18 +60,12 @@ Committing Changes
 Always pull before starting:
     1. Click Sync Changes this prevents conflicts.
 
-🔀 9. Merging Your Work
-When your feature is ready:
-
-Push your branch
-
-Go to GitHub
-
-Open a Pull Request
-
-Another team member reviews it
-
-Merge into main or dev
+Merging Your Work
+    1. Push your branch
+    2. Go to GitHub
+    3. Open a Pull Request
+    4. Another team member reviews it
+    5. Merge into main or dev
 
 This keeps the project stable.
 
