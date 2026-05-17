@@ -1,0 +1,13 @@
+GameEntity : "{6EC95DD403B97326}Prefabs/Characters/HeadGear/Helmet_HSAT_01/Helmet_HSAT_01_base.et" {
+ ID "5112706CD4157AC7"
+ components {
+  InventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{615F1DBFC5F8F298}" {
+    ItemPhysAttributes ItemPhysicalAttributes "{615F1DBFC5F8F28A}" {
+     Weight 0.2
+     ItemVolume 50
+    }
+   }
+  }
+ }
+}

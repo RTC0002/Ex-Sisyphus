@@ -1,0 +1,22 @@
+GameProject {
+ ID "Camp_Longbow_Jun25Rev0"
+ GUID "65B126F5D9A59CDE"
+ TITLE "Camp Longbow"
+ Dependencies {
+  "648297C0F03CE43A" "5AE50EC5B8D6F4AE" "58D0FB3206B6F859" "5B0D1E4380971EBD" "66D74CE7E94C5D05" "672B0395726428B6"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

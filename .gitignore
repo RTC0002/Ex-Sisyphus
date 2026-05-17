@@ -1,0 +1,22 @@
+
+# Workbench internal DB
+resourceDatabase.rdb
+
+# Ignore logs and tmp files
+*.log
+*.tmp
+*.bak
+*.lock
+
+# Ignore compiled caches
+*.cdb
+*.adb
+*.pdb
+*.idb
+
+# Windows junk
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
